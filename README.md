@@ -6,9 +6,9 @@ Collaborative school project developed at **Futuregames Warsaw** in **Unity (C#)
 **Portfolio:** [hzunigaz.github.io](https://hzunigaz.github.io/)
 
 ## Overview
-Dark stylized 3D action game focused on combat feel, enemy encounters, and atmospheric presentation.
+Dark stylized 3D action side scroller game focused on combat, platforming , enemy encounters, and atmospheric presentation.
 
 ## My Contributions
 - **Combat & Enemy Design:** Supported combat tuning, enemy behavior concepts, main character.
 - **In-Engine Integration:** Handled setup and hookups for animations, UI, and audio inside Unity.
-- **Programming Support:** Assisted with gameplay scripting and bug fixing alongside the engineering team.
+- **Programming Support:** Assisted with gameplay scripting and bug fixing alongside the programmer.
